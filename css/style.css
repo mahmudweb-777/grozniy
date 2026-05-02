@@ -1140,11 +1140,12 @@ footer {
 
 @media (max-width: 600px) {
 
-    .section-header{
-        .section-title{
+    .section-header {
+        .section-title {
             font-size: 30px;
         }
     }
+
     .hero-stats {
         flex-direction: column;
         gap: 2rem;
